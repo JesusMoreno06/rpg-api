@@ -1,0 +1,17 @@
+{
+  "name": "rpg-api",
+  "version": "1.0.0",
+  "description": "API REST para gestión de personajes y batallas RPG",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "uuid": "^14.0.0"
+  }
+}
